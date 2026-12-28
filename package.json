@@ -1,0 +1,17 @@
+{
+  "name": "@fajarsynergytech/local-service-aeo-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and library auditing static local-service websites for robots.txt AI crawler rules, llms.txt, JSON-LD, and RFC 9116 security.txt.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": {
+    "aeo-check": "./bin/aeo-check.mjs"
+  },
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/checker.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
